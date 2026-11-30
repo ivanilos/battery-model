@@ -6,6 +6,8 @@ The project uses [uv](https://docs.astral.sh/uv/getting-started/installation/) p
 
 ## Running
 
+### Locally
+
 1. Install dependencies and set up the virtual environment.
 ```
 uv sync
@@ -14,4 +16,16 @@ uv sync
 2. In the root directory, run using uv.
 ```
 uv run battery-model
+```
+
+### Container
+
+1. Build the image
+```
+podman build -t my-app:latest .
+```
+
+2. Create the container and run
+```
+podman run my-app
 ```
