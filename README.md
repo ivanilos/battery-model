@@ -1,5 +1,5 @@
 # battery-model
-Model of a battery charging and discharging to maximise profits given historical data of prices of energy. The model is online, that is, it works on data without knowing the future prices. It focuses on a single market with 30 min price windows. It considers loss during charges, discharges, battery health and max capacity loss. It ignores capex or fixed costs for the battery.
+Model of a battery charging and discharging to maximise profits given historical data of prices of energy. The model is online, that is, it works on data without knowing the future prices. It focuses on a single market with 30 min price windows. It considers loss during charges, discharges, battery health and max capacity loss. It ignores capex or fixed costs for the battery operation.
 
 ## Prerequisites
 The project uses [uv](https://docs.astral.sh/uv/getting-started/installation/) package and project manager.
